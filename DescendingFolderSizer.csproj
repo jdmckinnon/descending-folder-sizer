@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>DescendingFolderSizer</AssemblyName>
+    <RootNamespace>DescendingFolderSizer</RootNamespace>
+    <ApplicationTitle>Descending Folder Sizer</ApplicationTitle>
+    <ApplicationIcon>DFS.ico</ApplicationIcon>
+    <Version>1.1.0</Version>
+    <Authors>John McKinnon</Authors>
+    <Company>John McKinnon</Company>
+    <Product>Descending Folder Sizer</Product>
+    <Copyright>Copyright (c) 2026 John McKinnon</Copyright>
+    <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Resource Include="DFS.ico" />
+  </ItemGroup>
+
+</Project>
